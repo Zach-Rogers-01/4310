@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meal Tracker</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-glow"></div>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Meal & Calorie Tracker</h1>
+        <p>Track your meals and stay on top of your daily nutrition.</p>
+    </div>
+
+    <div class="form-group">
+
+        <div class="input-group">
+            <label for="day">Day</label>
+            <input type="text" id="day" placeholder="Monday">
+        </div>
+
+        <div class="input-group">
+            <label for="mealName">Meal Name</label>
+            <input type="text" id="mealName" placeholder="Chicken Salad">
+        </div>
+
+        <div class="input-group">
+            <label for="calories">Calories</label>
+            <input type="number" id="calories" placeholder="450">
+        </div>
+
+    </div>
+
+    <div class="button-group">
+        <button class="primary-btn" onclick="addMeal()">
+            Add Meal
+        </button>
+
+        <button class="secondary-btn" onclick="loadMeals()">
+            Load Meals
+        </button>
+
+        <button class="secondary-btn" onclick="exportMeals()">
+            Export Meals
+        </button>
+    </div>
+
+    <div class="meal-section">
+        <h2>Meals</h2>
+        <ul id="mealList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
